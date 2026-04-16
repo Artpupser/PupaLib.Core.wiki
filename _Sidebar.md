@@ -1,7 +1,1 @@
-## PupaLib.Core
-
-**[[Home]]**
-
-### Links
-- [Source on GitHub](https://github.com/Artpupser/PupaLib.Core)
-- [Clone wiki](https://github.com/Artpupser/PupaLib.Core.wiki.git)
+[![Namespace](https://img.shields.io/badge/PupaLib.Core-black?style=for-the-badge)](https://github.com/Artpupser/PupaLib.Core)
